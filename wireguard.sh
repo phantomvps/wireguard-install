@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # WireGuard VPN server setup for a fresh Ubuntu 22.04/24.04 or Debian 12/13 server.
 # Guide: https://phantomvps.com/blog/wireguard-one-command-install
-# Status: BETA. Use it on a fresh server and read it before you run it. Problems: support@phantomvps.com
+# Status: tested on fresh Ubuntu 24.04 and Debian 12 servers (9 December 2026). Use it on a fresh server and read it before you run it. Problems: support@phantomvps.com
 #
 #   bash wireguard.sh                 install the server and create the first client ("phone")
 #   bash wireguard.sh add NAME        add another client
