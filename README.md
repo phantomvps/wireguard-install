@@ -1,8 +1,8 @@
-# WireGuard one-command install (beta)
+# WireGuard one-command install
 
 Turns a fresh Ubuntu 22.04/24.04 or Debian 12/13 server into your own WireGuard VPN and shows a QR code for your phone.
 
-**Status: beta.** Use it on a fresh server and read it before you run it.
+**Status: tested** on fresh Ubuntu 24.04 and Debian 12 servers on 9 December 2026 (install, a working client connection, a second run and a reboot). Use it on a fresh server and read it before you run it.
 
 ```
 wget https://phantomvps.com/blog/wireguard.sh
