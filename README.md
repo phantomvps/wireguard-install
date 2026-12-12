@@ -20,3 +20,8 @@ Full guide: https://phantomvps.com/blog/wireguard-one-command-install?ref=github
 Made by the PhantomVPS team. Works with any provider. Use it lawfully.
 
 Related: [server-install-scripts](https://github.com/phantomvps/server-install-scripts) (Docker, Fail2ban, Xray REALITY and more), [amneziawg-install](https://github.com/phantomvps/amneziawg-install) (WireGuard with obfuscation, for networks that block plain WireGuard), [ready apps](https://phantomvps.com/ready-apps?ref=github). MIT license.
+
+## Docs and mirrors
+
+- Docs: [WireGuard ready app docs](https://phantomvps.com/docs/app-wireguard?ref=github)
+- Primary repository: [GitHub](https://github.com/phantomvps/wireguard-install). Read-only mirror: [GitLab](https://gitlab.com/phantomvps/wireguard-install), synced daily. Please open issues and pull requests on GitHub.
